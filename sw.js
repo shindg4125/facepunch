@@ -1,4 +1,4 @@
-const CACHE = "facepunch-v4";
+const CACHE = "facepunch-v5";
 const ASSETS = [
   "./",
   "./index.html",
